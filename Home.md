@@ -2,11 +2,10 @@ Bienvenue sur le Wiki de Ralf' Le Contrôleur!
 
 Vous trouverez ici toutes les spécifications, explications et descriptions des différentes parties du projet _Ralf' Le Contrôleur_ .
 
-# Description du projet
-## Contexte
+# Contexte
 Ce projet s'inscrit dans le module optionnel Culture Maker, encadré par M. Jeremie Crenne. Il vise à initier et sensibiliser les élèves à la pratique du DIY (Do It Yourself) par la conception et la réalisation d'un contrôleur MIDI.
 
-## Le contrôleur.
+# Le contrôleur.
 ### Pourquoi un contrôleur ?
 Il arrive souvent, lorsque l'on utilise des logiciels d'assistance à la création (Photoshop, Ableton, Blender etc.), que les périphériques de saisie « classiques » (souris, trackpad, clavier) ne suffisent plus. Il est donc intéressant pour un grand nombre de personnes d'avoir à disposition d'autres périphériques, que nous appellerons « contrôleurs », plus adaptés à leurs besoins.
 
